@@ -1,0 +1,16 @@
+question_id,topic,subtopic,marks_obtained,max_marks,time_spent_seconds
+1,Physics,Refraction,2,5,120
+2,Physics,Lens Formula,1,5,180
+3,Physics,Wave Properties,1,5,90
+4,Physics,Newton's Laws,4,5,60
+5,Physics,Friction,3,5,100
+6,Physics,Heat Transfer,3,5,80
+7,Mathematics,Quadratic Equations,4,5,70
+8,Mathematics,Factorization,5,5,50
+9,Mathematics,Triangles,2,5,140
+10,Mathematics,Angles,1,5,110
+11,Mathematics,Trig Ratios,2,5,160
+12,Physics,Refraction,3,5,100
+13,Physics,Wave Properties,0,5,200
+14,Mathematics,Quadratic Equations,3,5,90
+15,Mathematics,Angles,2,5,130
